@@ -2,6 +2,10 @@
 
 A self-hosted, single-account file vault for a Linux VPS. It supports password-protected uploads, downloads, and deletion, with persistent Docker storage.
 
+## Public portfolio demo
+
+The static portfolio demo is published at `https://fuadnaheean.github.io/DataVault/` after the GitHub Pages workflow completes. It uses fictional sample files only and does not connect to the private vault backend or accept uploads.
+
 ## Deploy on a Linux VPS
 
 Install Docker Engine and the Docker Compose plugin, then:
