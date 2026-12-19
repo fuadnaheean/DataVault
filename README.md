@@ -4,7 +4,17 @@ A self-hosted, single-account file vault for a Linux VPS. It supports password-p
 
 ## Public portfolio demo
 
-The static portfolio demo is published at `https://fuadnaheean.github.io/DataVault/` after the GitHub Pages workflow completes. It uses fictional sample files only and does not connect to the private vault backend or accept uploads.
+The static, read-only demo is intended for interviewers: [`https://fuadnaheean.github.io/DataVault/`](https://fuadnaheean.github.io/DataVault/). It includes fictional sample files, search, filters, and previews. It does not connect to the private vault backend or accept uploads.
+
+To publish it, enable GitHub Pages in the repository under **Settings → Pages → Build and deployment → Source: GitHub Actions**, then run the **Deploy public demo to GitHub Pages** workflow from the Actions tab. The URL above will work after that workflow succeeds.
+
+To preview it locally, open `docs/index.html` with the VS Code Live Server extension, or run this from the repository root:
+
+```sh
+python -m http.server 8080 --directory docs
+```
+
+Then visit `http://localhost:8080`.
 
 ## Deploy on a Linux VPS
 
